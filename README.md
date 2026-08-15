@@ -93,9 +93,9 @@ npm run lint
 
 ## 5. 27강 이후: 서버 연동이 필요합니다
 
-27강부터는 실제 Spring Boot 백엔드 서버와 통신하는 코드가 등장합니다. 이 폴더들을 실행하려면:
+27강부터는 실제 Spring Boot 백엔드 서버와 통신하는 코드가 등장합니다. 이 저장소의 `backend/teamboard-api`에 실습용 참조 백엔드가 포함되어 있습니다. 이 폴더들을 실행하려면:
 
-1. 강의에서 준비한(또는 직접 만든) Spring Boot 백엔드 서버가 실행 중이어야 합니다.
+1. `backend/teamboard-api`에서 `./mvnw spring-boot:run`으로 백엔드를 먼저 띄우세요(Java 21 필요, 자세한 내용은 `backend/README.md` 참고). `http://localhost:8080`에서 뜹니다.
 2. 각 폴더의 `.env` 파일에 있는 `VITE_API_BASE_URL` 값이 실제 백엔드 주소와 일치하는지 확인하세요.
 
 ```
