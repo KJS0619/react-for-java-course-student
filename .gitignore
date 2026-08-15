@@ -1,0 +1,15 @@
+# 모든 강의 폴더 공통
+**/node_modules
+**/dist
+**/dist-ssr
+**/*.local
+**/.env.local
+**/.env.*.local
+
+# 에디터
+**/.vscode/*
+!**/.vscode/extensions.json
+**/.idea
+
+# OS
+**/.DS_Store

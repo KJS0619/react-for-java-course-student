@@ -1,0 +1,29 @@
+import PageHeader from "./components/PageHeader";
+import { Post } from "./types/post";
+
+const postList: Post[] = [
+  { id: 1, title: "첫 게시글", author: "김개발", createdAt: "2026-08-01", category: "자유" },
+  { id: 2, title: "질문 있습니다", author: "이자바", createdAt: "2026-08-02", category: "질문" },
+  { id: 3, title: "공지사항입니다", author: "관리자", createdAt: "2026-08-03", category: "공지" },
+];
+
+function App() {
+  const questionPosts = postList.filter((post) => post.category === "질문");
+
+  return (
+    <div>
+      <PageHeader />
+      {questionPosts.length > 0 ? (
+        <ul>
+          {questionPosts.map(({ id, title, author }) => (
+            <li key={id}>{`${title} - ${author}`}</li>
+          ))}
+        </ul>
+      ) : (
+        <p>등록된 질문이 없습니다.</p>
+      )}
+    </div>
+  );
+}
+
+export default App;
